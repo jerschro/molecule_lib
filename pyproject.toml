@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "molecule-lib"
+version = "2025.9.3.5"
+authors = [
+  { name = "Jeremy Neil Schroeder", email = "jeremynschroeder@gmail.com" },
+]
+description = "A python library for manipulating molecular structures."
+readme = "README.md"
+requires-python = ">= 3.10"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = ["numpy>=2.3.2"]
+
+[project.optional-dependencies]
+rdkit = ["rdkit"]
+
+[project.urls]
+Homepage = "https://github.com/jerschro/molecule_lib"
+Documentation = "https://jerschro.github.io/molecule_lib_documentation"
+Issues = "https://github.com/jerschro/molecule_lib_documentation/issues"
+
+
